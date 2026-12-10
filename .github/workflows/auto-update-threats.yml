@@ -1,0 +1,52 @@
+name: Auto-Update Active Threat Intelligence (CISA KEV + EPSS)
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-threat-intel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync official CISA KEV and FIRST EPSS feeds
+        run: python3 .agents/skills/gov-security-architect/scripts/sync_threat_intel.py
+
+      - name: Validate repository integrity
+        run: python3 scripts/validate_skill.py
+
+      - name: Detect threat-intel changes
+        id: check
+        run: |
+          if git diff --quiet -- VERSION CHANGELOG.md .agents/skills/gov-security-architect/assets/live-threat-intel.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            NEW_VER=$(tr -d '[:space:]' < VERSION)
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "version=$NEW_VER" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open Verified Update Pull Request
+        if: steps.check.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(release): v${{ steps.check.outputs.version }} threat-intel and changelog sync"
+          title: "Release v${{ steps.check.outputs.version }} — CISA KEV Watchlist Update"
+          body-path: .agents/skills/gov-security-architect/assets/last-update-notes.md
+          branch: bot/threat-intel-sync
+          delete-branch: true
+          labels: |
+            security
+            automated-intel

@@ -1,0 +1,9 @@
+govsec-agent-skills
+Copyright 2026 Vusal Aliyev (https://github.com/aliyeW)
+
+This project includes security architecture baselines, audit scripts, and
+AI coding agent skills originally authored by Vusal Aliyev.
+
+If you redistribute or build derivative works from this repository under the
+Apache License 2.0, you must retain this NOTICE file and clearly document any
+modifications made to the original files.

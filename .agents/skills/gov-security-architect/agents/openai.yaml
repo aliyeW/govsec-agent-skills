@@ -1,0 +1,6 @@
+interface:
+  display_name: "Gov Security Architect"
+  short_description: "OWASP ASVS 5.0 (L2/L3), Nginx/WAF/SIEM hardening, PQC/eBPF, and UN EGDI / WCAG 2.1 AA audits."
+  default_prompt: "Use $gov-security-architect to review or harden this server, API, or public portal against OWASP ASVS 5.0, WAF/SIEM, and WCAG 2.1 AA."
+policy:
+  allow_implicit_invocation: true

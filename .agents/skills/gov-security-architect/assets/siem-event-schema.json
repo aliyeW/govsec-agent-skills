@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Government Portal SIEM Security Event Schema (ECS-Aligned)",
+  "type": "object",
+  "required": [
+    "timestamp",
+    "event_id",
+    "trace_id",
+    "service",
+    "category",
+    "action",
+    "outcome",
+    "severity",
+    "source_ip"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "UTC ISO-8601 timestamp"
+    },
+    "event_id": {
+      "type": "string",
+      "description": "Unique event UUIDv4"
+    },
+    "trace_id": {
+      "type": "string",
+      "description": "Correlates Nginx X-Request-ID with application and DB logs"
+    },
+    "service": {
+      "type": "string",
+      "description": "Component name (e.g., e-service-api, online-appeal-module, cms-admin)"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "authentication",
+        "authorization",
+        "session",
+        "waf_block",
+        "data_access",
+        "admin_change",
+        "file_upload",
+        "system_error"
+      ]
+    },
+    "action": { "type": "string" },
+    "outcome": { "type": "string", "enum": ["success", "failure", "blocked"] },
+    "severity": { "type": "string", "enum": ["info", "low", "medium", "high", "critical"] },
+    "actor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "user_id_hash": {
+          "type": "string",
+          "description": "Salted SHA-256 hash or opaque UUID (never plaintext national ID/FIN)"
+        },
+        "role": { "type": "string" },
+        "auth_method": {
+          "type": "string",
+          "enum": ["sso_oidc", "mfa_totp", "mfa_webauthn", "mtls", "anonymous"]
+        }
+      }
+    },
+    "source_ip": { "type": "string" },
+    "http": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": { "type": "string" },
+        "path": { "type": "string" },
+        "status_code": { "type": "integer" },
+        "user_agent": { "type": "string" }
+      }
+    },
+    "target_resource": { "type": "string" },
+    "reason_code": { "type": "string" }
+  }
+}

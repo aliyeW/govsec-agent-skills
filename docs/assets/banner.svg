@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="govsec-agent-skills banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111c30"/>
+      <stop offset="100%" stop-color="#0f2537"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+  <g transform="translate(76, 86)">
+    <path d="M58 6 L108 26 V68 C108 104 86 130 58 144 C30 130 8 104 8 68 V26 Z"
+          fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+    <path d="M58 22 L92 36 V67 C92 94 76 113 58 124 C40 113 24 94 24 67 V36 Z"
+          fill="#13233a" stroke="#34d399" stroke-width="1.5" opacity="0.9"/>
+    <path d="M42 70 L53 81 L76 56" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="230" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">govsec-agent-skills</text>
+
+  <text x="230" y="174" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="20" fill="#cbd5e1">Government Portal, E-Service API &amp; Server Security Skill for AI Coding Agents</text>
+
+  <g transform="translate(230, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <rect x="0" y="0" width="146" height="32" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="73" y="21" text-anchor="middle" fill="#38bdf8">OWASP ASVS 5.0</text>
+
+    <rect x="160" y="0" width="166" height="32" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="243" y="21" text-anchor="middle" fill="#34d399">WAF · eBPF · SIEM</text>
+
+    <rect x="340" y="0" width="160" height="32" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="420" y="21" text-anchor="middle" fill="#e2e8f0">EGDI · WCAG 2.1 AA</text>
+
+    <rect x="514" y="0" width="166" height="32" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="597" y="21" text-anchor="middle" fill="#fbbf24">CISA KEV Auto-Sync</text>
+  </g>
+
+  <text x="230" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13" fill="#64748b">Compatible with Claude Code  |  OpenAI Codex CLI  |  Gemini CLI  ·  Apache-2.0</text>
+</svg>

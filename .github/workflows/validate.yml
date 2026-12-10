@@ -1,0 +1,27 @@
+name: Validate GovSec Agent Skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run structure, JSON, Python and version validator
+        run: python3 scripts/validate_skill.py
+
+      - name: Run static security self-scan on repository scripts
+        run: |
+          python3 .agents/skills/gov-security-architect/scripts/scan_code_sinks.py scripts
+          python3 .agents/skills/gov-security-architect/scripts/scan_code_sinks.py .agents/skills/gov-security-architect/scripts

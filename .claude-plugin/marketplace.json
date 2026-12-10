@@ -1,0 +1,19 @@
+{
+  "name": "govsec-agent-skills",
+  "owner": {
+    "name": "Vusal Aliyev",
+    "url": "https://github.com/aliyeW"
+  },
+  "metadata": {
+    "description": "OWASP ASVS 5.0, hardened server/WAF/SIEM templates, UN EGDI / WCAG 2.1 AA compliance, and live CISA KEV checks for public-sector portals and APIs.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gov-security-architect",
+      "description": "Security architecture, code review, and infrastructure hardening skill for government portals, e-service APIs, and CMS platforms.",
+      "source": "./.agents/skills/gov-security-architect",
+      "strict": false
+    }
+  ]
+}
