@@ -52,7 +52,7 @@ On Windows PowerShell:
 ```powershell
 git clone https://github.com/aliyeW/govsec-agent-skills.git
 cd govsec-agent-skills
-python scripts/install.py all
+python scripts/install.py all   # or: py -3 scripts/install.py all
 ```
 
 ### 2. Platform-Specific Invocation
