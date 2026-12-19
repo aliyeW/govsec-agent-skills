@@ -1,12 +1,177 @@
 {
   "schema_version": "1.1",
   "seeded": false,
-  "skill_version": "1.0.0",
-  "updated_at_utc": "2026-12-10T11:56:42Z",
+  "skill_version": "1.0.1",
+  "updated_at_utc": "2026-12-19T05:13:09Z",
   "source": "CISA KEV + FIRST EPSS (sanitized read-only intelligence)",
-  "catalog_version": "2026.12.09",
-  "total_matched": 602,
+  "catalog_version": "2026.12.18",
+  "total_matched": 617,
   "active_watchlist": [
+    {
+      "cve_id": "CVE-2026-154269",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.006,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2022-32793",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.0225,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2022-26771",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.028,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-41225",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.0086,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2025-4123",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "vendor": "Grafana",
+      "product": "Grafana",
+      "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.987,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2025-46337",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "ADOdb",
+      "product": "ADOdb",
+      "name": "ADOdb SQL Injection Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.016,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2024-38474",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "Apache",
+      "product": "HTTP Server",
+      "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.0445,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2023-45648",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "Apache",
+      "product": "Tomcat",
+      "name": "Apache Tomcat Improper Input Validation Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.2781,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-142383",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.5813,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-131524",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software a",
+      "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-",
+      "ransomware_use": "Unknown",
+      "epss": 0.0985,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-142119",
+      "date_added": "2026-12-15",
+      "due_date": "2026-12-18",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.2841,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-123903",
+      "date_added": "2026-12-15",
+      "due_date": "2026-12-18",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.8556,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-147577",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.04,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-0342",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-24",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.0432,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
+    {
+      "cve_id": "CVE-2026-105519",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "ransomware_use": "Unknown",
+      "epss": 0.9918,
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
+    },
     {
       "cve_id": "CVE-2026-52910",
       "date_added": "2026-12-09",
@@ -15,7 +180,7 @@
       "product": "Kernel",
       "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.0016,
+      "epss": 0.0067,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -26,7 +191,7 @@
       "product": "BIG-IP APM",
       "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": null,
+      "epss": 0.1246,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -37,7 +202,7 @@
       "product": "AI Guardrails and Red Team",
       "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": null,
+      "epss": 0.051,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -48,7 +213,7 @@
       "product": "Secure Email Gateway",
       "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": null,
+      "epss": 0.1018,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -59,7 +224,7 @@
       "product": "Exchange Server",
       "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerabili",
       "ransomware_use": "Unknown",
-      "epss": 0.0306,
+      "epss": 0.3028,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -81,7 +246,7 @@
       "product": "Core",
       "name": "Drupal Core Remote Code Execution Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.1685,
+      "epss": 0.773,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -103,7 +268,7 @@
       "product": "VMware vCenter",
       "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.0493,
+      "epss": 0.1379,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -125,7 +290,7 @@
       "product": "Axis",
       "name": "Apache Axis Unsafe Reflection Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.6949,
+      "epss": 0.7186,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -180,7 +345,7 @@
       "product": "Connect Secure",
       "name": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.01,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -191,7 +356,7 @@
       "product": "Community Edition and Enterprise Edition",
       "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.7645,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -202,7 +367,7 @@
       "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
       "name": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vuln",
       "ransomware_use": "Unknown",
-      "epss": 0.0898,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -213,7 +378,7 @@
       "product": "VMware ESX",
       "name": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.009,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -224,7 +389,7 @@
       "product": "Kernel",
       "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.2356,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -235,7 +400,7 @@
       "product": "PHP",
       "name": "PHP Memory Corruption Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 1.0,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -246,7 +411,7 @@
       "product": "PHP",
       "name": "PHP Stale Internal Request-State Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 1.0,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -257,7 +422,7 @@
       "product": "Multiple Products",
       "name": "Fortinet Multiple Products Path Traversal Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.0131,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -268,7 +433,7 @@
       "product": "Secure Email Gateway",
       "name": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.0662,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     },
     {
@@ -279,172 +444,7 @@
       "product": "PAN-OS",
       "name": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
       "ransomware_use": "Unknown",
-      "epss": 0.0237,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-104935",
-      "date_added": "2026-10-13",
-      "due_date": "2026-10-16",
-      "vendor": "Ivanti",
-      "product": "Connect Secure",
-      "name": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.931,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2016-3081",
-      "date_added": "2026-10-08",
-      "due_date": "2026-10-11",
-      "vendor": "Apache",
-      "product": "Struts",
-      "name": "Apache Struts Command Injection Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.9692,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-88779",
-      "date_added": "2026-10-04",
-      "due_date": "2026-10-07",
-      "vendor": "Citrix",
-      "product": "NetScaler",
-      "name": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.1141,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-104286",
-      "date_added": "2026-10-01",
-      "due_date": "2026-10-04",
-      "vendor": "Fortinet",
-      "product": "FortiMail",
-      "name": "Fortinet FortiMail Path Traversal Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.4844,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-76504",
-      "date_added": "2026-09-30",
-      "due_date": "2026-10-03",
-      "vendor": "Cisco",
-      "product": "Catalyst SD-WAN Manager",
-      "name": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.6399,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-88772",
-      "date_added": "2026-09-27",
-      "due_date": "2026-09-30",
-      "vendor": "Citrix",
-      "product": "NetScaler",
-      "name": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.7657,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-88771",
-      "date_added": "2026-09-27",
-      "due_date": "2026-09-30",
-      "vendor": "Citrix",
-      "product": "NetScaler",
-      "name": "Citrix NetScaler Improper Input Validation Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.791,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-67279",
-      "date_added": "2026-09-25",
-      "due_date": "2026-09-28",
-      "vendor": "MikroTik",
-      "product": "RouterOS",
-      "name": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.1354,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-65660",
-      "date_added": "2026-09-25",
-      "due_date": "2026-09-28",
-      "vendor": "Microsoft",
-      "product": "SharePoint",
-      "name": "Microsoft SharePoint Code Injection Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.0985,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-87902",
-      "date_added": "2026-09-25",
-      "due_date": "2026-09-28",
-      "vendor": "WordPress",
-      "product": "Core",
-      "name": "WordPress Core Remote File Inclusion Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.9577,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-94127",
-      "date_added": "2026-09-22",
-      "due_date": "2026-09-25",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "name": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.3468,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2025-39964",
-      "date_added": "2026-09-18",
-      "due_date": "2026-09-21",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "name": "Linux Kernel Race Condition Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.016,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-53266",
-      "date_added": "2026-09-18",
-      "due_date": "2026-09-21",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "name": "Linux Kernel Out-of-Bounds Write Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.0093,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2025-39682",
-      "date_added": "2026-09-18",
-      "due_date": "2026-09-21",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "name": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.0323,
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
-    },
-    {
-      "cve_id": "CVE-2026-76460",
-      "date_added": "2026-09-16",
-      "due_date": "2026-09-19",
-      "vendor": "Cisco",
-      "product": "Identity Services Engine",
-      "name": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
-      "ransomware_use": "Unknown",
-      "epss": 0.7598,
+      "epss": null,
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Note"
     }
   ]
