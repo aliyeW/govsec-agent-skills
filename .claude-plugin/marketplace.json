@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "OWASP ASVS 5.0, hardened server/WAF/SIEM templates, UN EGDI / WCAG 2.1 AA compliance, and live CISA KEV checks for public-sector portals and APIs.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
